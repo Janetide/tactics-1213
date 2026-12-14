@@ -1,0 +1,29 @@
+/* Emberfall Tactics — page chrome around the game canvas. */
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; background: #101214; }
+body {
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+  color: #f2ead8;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.stage {
+  width: min(1280px, 100vw);
+  padding: 12px;
+}
+canvas {
+  display: block;
+  width: 100%;
+  height: auto;
+  background: #181b1f;
+  border: 1px solid #2c3138;
+  border-radius: 8px;
+}
+.hint {
+  margin: 10px 4px 0;
+  font-size: 13px;
+  line-height: 1.5;
+  color: #9a938a;
+}
